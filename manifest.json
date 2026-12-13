@@ -1,0 +1,9 @@
+{
+  "name": "PLANET NOVA",
+  "short_name": "PLANET NOVA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "orientation": "landscape"
+}
