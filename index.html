@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#070b1d"><meta name="description" content="PLANET NOVA - Build your planet. Rule the galaxy.">
+  <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+  <title>PLANET NOVA</title>
+</head>
+<body>
+  <div id="loading">LOADING PLANET NOVA…</div>
+  <div id="hud"><div class="brand">PLANET <span>NOVA</span></div><div class="tagline">BUILD YOUR PLANET. RULE THE GALAXY.</div><div id="message">EARTH UNDER ATTACK</div><div class="help">Drag to look around · Tap LAUNCH to begin</div><button id="launch">LAUNCH ESCAPE POD</button></div>
+  <div id="status">MISSION: SURVIVE</div>
+  <script type="module" src="game.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script>
+</body></html>
