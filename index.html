@@ -1,15 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-  <meta name="theme-color" content="#070b1d"><meta name="description" content="PLANET NOVA - Build your planet. Rule the galaxy.">
-  <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
-  <title>PLANET NOVA</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#080d18">
+  <title>PLANET NOVA — Escape the Area</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <div id="loading">LOADING PLANET NOVA…</div>
-  <div id="hud"><div class="brand">PLANET <span>NOVA</span></div><div class="tagline">BUILD YOUR PLANET. RULE THE GALAXY.</div><div id="message">EARTH UNDER ATTACK</div><div class="help">Drag to look around · Tap LAUNCH to begin</div><button id="launch">LAUNCH ESCAPE POD</button></div>
-  <div id="status">MISSION: SURVIVE</div>
-  <script type="module" src="game.js"></script>
-  <script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script>
-</body></html>
+  <div id="loading"><div class="load-title">PLANET NOVA</div><div class="load-sub">INITIALIZING EVACUATION SYSTEM</div><div class="load-track"><div id="load-fill"></div></div><div id="load-percent">0%</div></div>
+  <div id="game"></div>
+  <div id="hud">
+    <div class="topline"><span class="brand">PLANET NOVA</span><span class="alert">● METEOR WARNING</span></div>
+    <div class="mission"><small>EMERGENCY MISSION</small><strong>ESCAPE THE AREA</strong><span id="objective">Reach the rocket and prepare for launch.</span></div>
+    <div class="status"><span>FUEL</span><b id="fuel-label">0%</b><div class="fuelbar"><i id="fuel-fill"></i></div></div>
+    <div id="hint">Move toward the rocket</div>
+    <div class="controls">
+      <div class="move-pad"><button id="forward">▲</button><div><button id="left">◀</button><button id="back">▼</button><button id="right">▶</button></div></div>
+      <div class="actions"><button id="interact">INTERACT</button><button id="run">RUN</button></div>
+    </div>
+  </div>
+  <div id="toast"></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
